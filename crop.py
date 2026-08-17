@@ -5,5 +5,5 @@ import matplotlib.pyplot as plt
 image = iio.imread(r"green.png")
 image = image[0:600,350:950,:]
 
-plt.imshow(image)
+plt.imshow(border)
 plt.show()
