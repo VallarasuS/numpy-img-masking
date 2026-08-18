@@ -1,0 +1,66 @@
+## NumPy Practice Questions
+
+- Create a 1D NumPy array containing numbers from 0 to 9.
+- Convert a 1D NumPy array into a 2D array with 2 rows.
+- Print the following attributes of a NumPy array:
+    - Shape
+    - Number of dimensions
+- Size of each element in bytes
+- Create a 3 × 3 NumPy array containing only True values.
+- Display the documentation of NumPy's arange() function.
+- Create one 1D NumPy array filled with zeros and another filled with ones.
+- Create a 1D NumPy array containing 10 evenly spaced values between 5 and 50.
+- Convert a Python list into a NumPy array.
+- Find the memory size, in bytes, of a NumPy array containing numbers from 0 to 9.
+- Reverse a 1D NumPy array.
+- Create a 3 × 3 identity matrix using NumPy.
+- Create a 4 × 4 NumPy array and extract:
+    - The first row
+    - The last column
+- Extract the odd-numbered rows and even-numbered columns from a NumPy array.
+- Stack two NumPy arrays horizontally.
+- Create a 4 × 4 NumPy array and extract its first two rows and first two columns.
+- Replace all odd numbers in a NumPy array with -1.
+- Find the indices of all non-zero elements in a NumPy array.
+- Find the common elements between two NumPy arrays.
+- Perform the following element-wise operations on two NumPy arrays:
+    - Addition
+    - Multiplication
+- Calculate the dot product of two NumPy arrays.
+- Calculate the following statistics for a NumPy array:
+    - Mean
+    - Median
+    - Standard deviation
+- Remove the elements from one array that are also present in another array.
+- Normalize a NumPy array so that all values are between 0 and 1.
+- Find the positions where two NumPy arrays contain matching elements.
+- Extract all numbers from a NumPy array that are between 5 and 10, inclusive.
+- Create a random 3 × 2 matrix and find its maximum and minimum values.
+- Sort a NumPy array based on the values in a specific column.
+- Delete the second column from a NumPy array and insert a new column in its place.
+- Swap columns 1 and 2 in a 2D NumPy array.
+- Generate 10 random integers between 1 and 100.
+- Create a 3 × 3 array of random integers and sort each row.
+- Shuffle the elements of a NumPy array randomly.
+- Create a 5 × 5 2D array with 1s on the border and 0s inside.
+- Check whether a NumPy array contains any NaN values.
+- Sort the rows of a 2D NumPy array according to the values in the second column.
+- Convert a 2D NumPy array into a 1D array.
+- Stack two NumPy arrays:
+    - Vertically
+    - Horizontally
+- Split a 1D NumPy array containing 9 elements into 3 equal parts.
+- Given two NumPy arrays, add them together and then square every element of the resulting array.
+- Find the inverse of a NumPy matrix.
+- Use Boolean indexing to extract all values from an array that are less than 30.
+- Count how many times each unique element occurs in a NumPy array.
+- Find both the intersection and union of two NumPy arrays.
+- Create an 8 × 8 checkerboard pattern using 0s and 1s.
+- Given an array and the number 3, find the array value closest to 3.
+- Convert a 1D NumPy array into an object array while retaining the original data type of each element.
+- Calculate the following for a NumPy array:
+    - Mean
+    - Median
+    - Standard deviation
+
+via [pynative.com](https://pynative.com)
